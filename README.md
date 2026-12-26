@@ -1,3 +1,5 @@
+![vscode-random-file banner](banner.jpg)
+
 # Random File Extension for Visual Studio Code
 
 ## Overview
